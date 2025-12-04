@@ -200,7 +200,7 @@ function openProject(id, index = 0) {
   });
   
 
-  // Links (hide if missing)
+  //Links (hide if missing)
   if (data.links?.case && data.links.case !== '#') {
     caseEl.href = data.links.case; caseEl.style.display = '';
   } else { caseEl.style.display = 'none'; }
